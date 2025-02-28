@@ -1,0 +1,73 @@
+# ===============
+# Unity Specific
+# ===============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Avoid ignoring Asset meta data (.meta) and ScriptableObject data
+!Assets/**/*.meta
+!Assets/**/*.asset
+
+# ===============
+# Visual Studio
+# ===============
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# ===============
+# JetBrains Rider
+# ===============
+.idea/
+*.iml
+
+# ===============
+# Mac OS
+# ===============
+.DS_Store
+
+# ===============
+# Steam Audio
+# ===============
+SteamAudio/
+SteamAudioCache/
+
+# ===============
+# Unity AR/VR SDKs
+# ===============
+Oculus/
+OpenVR/
+XR/
+
+# ===============
+# Logs and Crash Reports
+# ===============
+*.log
+*.dmp
+*.crash
+
+# ===============
+# Auto-generated Files
+# ===============
+*.apk
+*.unitypackage
+
+# ===============
+# Local Environment Files
+# ===============
+.env
+.env.local
+
