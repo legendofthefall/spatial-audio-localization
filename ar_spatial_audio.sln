@@ -1,0 +1,32 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamAudioUnity", "SteamAudioUnity.csproj", "{D3F5F8EA-3612-2782-6D3E-E7D79266B413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SteamAudioUnityEditor", "SteamAudioUnityEditor.csproj", "{C3AD3F02-6870-6841-3F4F-9B080F3BF83C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{ADC0D100-510D-E743-47D9-BF86161585EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D3F5F8EA-3612-2782-6D3E-E7D79266B413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3F5F8EA-3612-2782-6D3E-E7D79266B413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3F5F8EA-3612-2782-6D3E-E7D79266B413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3F5F8EA-3612-2782-6D3E-E7D79266B413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3AD3F02-6870-6841-3F4F-9B080F3BF83C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3AD3F02-6870-6841-3F4F-9B080F3BF83C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3AD3F02-6870-6841-3F4F-9B080F3BF83C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3AD3F02-6870-6841-3F4F-9B080F3BF83C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADC0D100-510D-E743-47D9-BF86161585EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADC0D100-510D-E743-47D9-BF86161585EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADC0D100-510D-E743-47D9-BF86161585EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADC0D100-510D-E743-47D9-BF86161585EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
